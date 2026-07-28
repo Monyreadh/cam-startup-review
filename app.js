@@ -108,13 +108,53 @@ const insights = [
       'That last point is often the deciding factor \u2014 sponsors want their name next to something trusted, which means the platform cannot let sponsorship influence rankings or coverage.',
       'CSR is designed around that separation from day one: sponsorship funds the platform\u2019s operations, but it never determines who gets covered or how.'
     ]
+  },
+  {
+    title: 'Reading the Early Signals in Cambodia\u2019s Funding Landscape',
+    category: 'Investor Perspective',
+    author: 'Sample Contributor',
+    date: 'Apr 3, 2026',
+    readTime: '4 min read',
+    tags: ['Investor Perspective', 'Funding'],
+    summary: 'Placeholder analysis of where early-stage capital is starting to concentrate.',
+    body: [
+      'This is a placeholder investor-perspective piece for prototype testing.',
+      'In production, this space would carry commentary from active local or regional investors on where they are seeing deal flow and what stages are hardest to fund.',
+      'The goal is to give founders a sense of the funding landscape without needing insider access to investor networks.'
+    ]
+  },
+  {
+    title: 'Inside the Startup Mapping Sprint',
+    category: 'Event Recap',
+    author: 'CSR Editorial Team',
+    date: 'Apr 14, 2026',
+    readTime: '3 min read',
+    tags: ['Event Recap', 'Community'],
+    summary: 'Placeholder recap of a community session validating the startup and ecosystem database.',
+    body: [
+      'This is a placeholder event recap for prototype testing.',
+      'In production, this space would summarize turnout, key takeaways, and any new startups or ecosystem actors surfaced during the session.'
+    ]
+  },
+  {
+    title: 'A Short Glossary for First-Time Founders',
+    category: 'Founder Resource',
+    author: 'CSR Editorial Team',
+    date: 'Apr 20, 2026',
+    readTime: '3 min read',
+    tags: ['Founder Resource', 'Education'],
+    summary: 'Placeholder explainer on common ecosystem terms \u2014 stages, cap tables, ESO, and more.',
+    body: [
+      'This is a placeholder founder-resource piece for prototype testing.',
+      'In production, this would be a plain-language glossary covering terms first-time founders run into when talking to investors and ESOs \u2014 things like cap table, runway, SAFE, and funding stage.'
+    ]
   }
 ];
 
 const events = [
-  { date: 'Mar 14, 2026', time: '2:00 PM', name: 'CSR Founding Partner Roundtable', organizer: 'Toptimize', type: 'Roundtable', venue: 'Phnom Penh (in person)', description: 'A closed-door session introducing CSR to prospective Founding Partners and gathering early feedback on the sponsorship model.', registrationLink: '#partners' },
-  { date: 'Apr 9, 2026', time: '9:00 AM', name: 'Cambodia Startup Mapping Sprint', organizer: 'CSR', type: 'Workshop', venue: 'Hybrid', description: 'A working session with ecosystem actors to validate and expand the startup and ecosystem actor database.', registrationLink: '#submit' },
-  { date: 'May 22, 2026', time: '6:00 PM', name: 'Founder Visibility Demo Night', organizer: 'CSR Partners', type: 'Demo Day', venue: 'Phnom Penh (in person)', description: 'Selected startups pitch to investors and corporate partners, with CSR profiling each founder story afterward.', registrationLink: '#submit' }
+  { dateObj: new Date('2026-08-14T14:00:00'), date: 'Aug 14, 2026', time: '2:00 PM', name: 'CSR Founding Partner Roundtable', organizer: 'Toptimize', type: 'Roundtable', venue: 'Phnom Penh (in person)', description: 'A closed-door session introducing CSR to prospective Founding Partners and gathering early feedback on the sponsorship model.', registrationLink: '#partners', attendees: 24, image: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=600&fit=crop' },
+  { dateObj: new Date('2026-09-09T09:00:00'), date: 'Sep 9, 2026', time: '9:00 AM', name: 'Cambodia Startup Mapping Sprint', organizer: 'CSR', type: 'Workshop', venue: 'Hybrid', description: 'A working session with ecosystem actors to validate and expand the startup and ecosystem actor database.', registrationLink: '#submit', attendees: 58, image: 'https://images.unsplash.com/photo-1515187029135-18ee286d815b?w=800&h=600&fit=crop' },
+  { dateObj: new Date('2026-10-22T18:00:00'), date: 'Oct 22, 2026', time: '6:00 PM', name: 'Founder Visibility Demo Night', organizer: 'CSR Partners', type: 'Demo Day', venue: 'Phnom Penh (in person)', description: 'Selected startups pitch to investors and corporate partners, with CSR profiling each founder story afterward.', registrationLink: '#submit', attendees: 112, image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop' }
 ];
 
 /* ============================================================
@@ -415,48 +455,56 @@ const insightTints = [
 ];
 
 function renderInsights() {
-  const [featured, ...rest] = insights;
-  const featuredEl = document.getElementById('insightFeatured');
-  if (featured) {
-    const idx = 0;
-    featuredEl.innerHTML = `
-      <div class="insight-featured-media" style="--tint1:${insightTints[idx % insightTints.length][0]};--tint2:${insightTints[idx % insightTints.length][1]}">
-        <span class="featured-tag">Recent post</span>
+  // Layout mirrors YC's Knowledge & News section: two small cards stacked
+  // on the left, one large featured story in the center, and a plain-text
+  // headline list on the right. Indices map onto the `insights` array as:
+  //   0        -> center (main feature)
+  //   1, 2      -> left column (stacked small cards)
+  //   3, 4, 5.. -> right column (headline list)
+  const [center, left1, left2, ...rest] = insights;
+
+  const leftEl = document.getElementById('insightYcLeft');
+  const centerEl = document.getElementById('insightYcCenter');
+  const rightEl = document.getElementById('insightYcRight');
+  if (!leftEl || !centerEl || !rightEl) return; // guard for older markup
+
+  const tintFor = idx => insightTints[idx % insightTints.length];
+
+  [left1, left2].forEach((item, i) => {
+    if (!item) return;
+    const realIdx = i + 1;
+    const tint = tintFor(realIdx);
+    leftEl.insertAdjacentHTML('beforeend', `
+      <button type="button" class="insight-mini-card read-more" data-insight="${realIdx}">
+        <div class="insight-mini-thumb" style="--tint1:${tint[0]};--tint2:${tint[1]}"></div>
+        <span class="insight-mini-title">${item.title}</span>
+      </button>`);
+  });
+
+  if (center) {
+    const tint = tintFor(0);
+    centerEl.innerHTML = `
+      <div class="insight-yc-center-media" style="--tint1:${tint[0]};--tint2:${tint[1]}">
+        <span class="featured-tag">${center.category}</span>
       </div>
-      <div class="insight-featured-content">
-        <div class="insight-meta"><span class="badge">${featured.category}</span><span class="muted small">${featured.date} • ${featured.readTime}</span></div>
-        <h3>${featured.title}</h3>
-        <p>${featured.summary}</p>
-        <div class="tags">${featured.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
+      <div class="insight-yc-center-body">
+        <h3>${center.title}</h3>
+        <p>${center.summary}</p>
         <div class="insight-footer">
-          <span class="muted small">By ${featured.author}</span>
+          <span class="muted small">By ${center.author} · ${center.date}</span>
           <button type="button" class="read-more" data-insight="0">Read preview →</button>
         </div>
       </div>`;
   }
 
-  // Only 3 demo articles exist right now, so this renders as a single
-  // page with no pagination controls rather than faking extra pages of
-  // duplicate content to match a template. Add pagination here once
-  // there's enough real content to justify it.
-  document.getElementById('insightGrid').innerHTML = rest.map((i, gridIdx) => {
-    const realIdx = gridIdx + 1;
-    const tint = insightTints[realIdx % insightTints.length];
-    return `
-    <article class="insight-card">
-      <div class="insight-thumb" style="--tint1:${tint[0]};--tint2:${tint[1]}"><span>${i.category}</span></div>
-      <div class="insight-card-body">
-        <div class="insight-meta"><span class="muted small">${i.date} • ${i.readTime}</span></div>
-        <h3>${i.title}</h3>
-        <p>${i.summary}</p>
-        <div class="tags">${i.tags.map(t => `<span class="tag">${t}</span>`).join('')}</div>
-        <div class="insight-footer">
-          <span class="muted small">By ${i.author}</span>
-          <button type="button" class="read-more" data-insight="${realIdx}">Read preview →</button>
-        </div>
-      </div>
-    </article>`;
-  }).join('');
+  rightEl.innerHTML = `
+    <h4 class="insight-yc-right-heading">More insights</h4>
+    <ul class="insight-yc-list">
+      ${rest.map((item, i) => {
+        const realIdx = i + 3;
+        return `<li><button type="button" class="read-more insight-yc-list-link" data-insight="${realIdx}">${item.title}</button></li>`;
+      }).join('')}
+    </ul>`;
 }
 
 function openInsightModal(idx) {
@@ -491,20 +539,81 @@ function setupInsightModal() {
   overlay.addEventListener('click', e => { if (e.target === overlay) closeInsightModal(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeInsightModal(); });
 }
+const eventIcons = {
+  calendar: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>',
+  users: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  clock: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>'
+};
+
+function getEventTimeUnits(target) {
+  const seconds = Math.max(0, Math.floor((+target - Date.now()) / 1000));
+  return {
+    total: seconds,
+    days: Math.floor(seconds / 86400),
+    hours: Math.floor((seconds % 86400) / 3600),
+    minutes: Math.floor((seconds % 3600) / 60),
+    seconds: seconds % 60
+  };
+}
+
 function renderEvents() {
-  document.getElementById('eventList').innerHTML = events.map(e => `
-    <article class="event-card">
-      <div class="event-date">${e.date}<div class="muted small">${e.time}</div></div>
-      <div>
-        <div class="tags"><span class="badge event-type">${e.type}</span></div>
+  document.getElementById('eventList').innerHTML = events.map((e, idx) => {
+    const t = getEventTimeUnits(e.dateObj);
+    return `
+    <article class="event-countdown-card" data-event-idx="${idx}">
+      <div class="ecc-media">
+        <img src="${e.image}" alt="${e.name}" loading="lazy">
+        <div class="ecc-media-fade"></div>
+        <span class="tags ecc-type-badge"><span class="badge event-type">${e.type}</span></span>
+        ${t.total > 0 && t.total < 86400 ? '<span class="ecc-urgent-badge">Starts Soon!</span>' : ''}
+      </div>
+      <div class="ecc-body">
         <h3>${e.name}</h3>
         <p class="muted small">${e.organizer} • ${e.venue}</p>
-        <p>${e.description}</p>
+        <p class="ecc-desc">${e.description}</p>
+
+        <div class="ecc-meta">
+          <span>${eventIcons.calendar} ${e.date}</span>
+          <span>${eventIcons.users} ${e.attendees} attending</span>
+        </div>
+
+        ${t.total > 0 ? `
+          <div class="ecc-countdown-label">${eventIcons.clock} Event starts in:</div>
+          <div class="ecc-countdown-grid">
+            <div class="ecc-unit"><div class="ecc-unit-value" data-unit="days">${String(t.days).padStart(2, '0')}</div><div class="ecc-unit-label">Days</div></div>
+            <div class="ecc-unit"><div class="ecc-unit-value" data-unit="hours">${String(t.hours).padStart(2, '0')}</div><div class="ecc-unit-label">Hours</div></div>
+            <div class="ecc-unit"><div class="ecc-unit-value" data-unit="minutes">${String(t.minutes).padStart(2, '0')}</div><div class="ecc-unit-label">Min</div></div>
+            <div class="ecc-unit"><div class="ecc-unit-value ecc-pulse" data-unit="seconds">${String(t.seconds).padStart(2, '0')}</div><div class="ecc-unit-label">Sec</div></div>
+          </div>
+        ` : `
+          <div class="ecc-started"><div class="ecc-started-title">Event Started!</div><div class="muted small">Join now to participate</div></div>
+        `}
+
+        <a class="button full ecc-cta" href="${e.registrationLink}">${t.total > 0 ? 'Reserve Your Spot' : 'Join Event'}</a>
       </div>
-      <a class="button secondary small" href="${e.registrationLink}">Register interest</a>
-    </article>
-  `).join('');
+    </article>`;
+  }).join('');
 }
+
+// Tick the countdown numbers every second without a full re-render, so
+// hover states / focus aren't interrupted while a timer is running.
+function tickEventCountdowns() {
+  document.querySelectorAll('.event-countdown-card').forEach(card => {
+    const e = events[Number(card.dataset.eventIdx)];
+    if (!e) return;
+    const t = getEventTimeUnits(e.dateObj);
+    if (t.total <= 0) return; // leave "Event Started!" state as rendered
+    const setUnit = (name, val) => {
+      const el = card.querySelector(`[data-unit="${name}"]`);
+      if (el) el.textContent = String(val).padStart(2, '0');
+    };
+    setUnit('days', t.days);
+    setUnit('hours', t.hours);
+    setUnit('minutes', t.minutes);
+    setUnit('seconds', t.seconds);
+  });
+}
+setInterval(tickEventCountdowns, 1000);
 
 function setupTabs() {
   document.querySelectorAll('.tab-btn').forEach(btn => {
