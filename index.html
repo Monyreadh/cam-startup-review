@@ -22,8 +22,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <!-- Fonts above are scoped to the .sponsor (Founding Partner) section only — see style.css -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 
   <!-- Google tag (gtag.js) -->
@@ -56,17 +55,42 @@
 
   <main id="home">
   <section class="hero">
-      <div class="container">
-        <div class="hero-copy">
-          <h1>CSR maps builders<br>into a <em>visible ecosystem</em></h1>
-        </div>
-        <div class="hero-footnote">
-          <p>"Cambodia's startup ecosystem has grown quickly, but most of what happens inside it is still tracked informally — through personal networks and word of mouth."</p>
-          <div class="hero-footnote-src">— Why CSR exists</div>
-        </div>
-        <a class="hero-cue" href="#feature">⌄</a>
-        <p class="microcopy">Demo prototype operated by Toptimize Co., Ltd. for desirability testing.</p>
+      <div class="container hero-head">
+        <h1>CSR maps builders<br>into <em>a visible ecosystem</em><sup>[1]</sup></h1>
       </div>
+
+      <div class="hero-gallery">
+        <div class="hero-gallery-img"><img src="images/meeting.png" alt="Founders collaborating"></div>
+        <div class="hero-gallery-img"><img src="images/photo2.png" alt="Ecosystem event"></div>
+        <div class="hero-gallery-img"><img src="images/photo3.png" alt="Startup team working"></div>
+        <div class="hero-gallery-img"><img src="images/photo4.png" alt="Partner discussion"></div>
+        <div class="hero-gallery-img"><img src="images/photo5.png" alt="Founders presenting"></div>
+      </div>
+
+      <div class="container hero-cite">
+        <p>[1] <em>"Cambodia's startup ecosystem has grown quickly, but most of what happens inside it is still tracked informally — through personal networks and word of mouth."</em></p>
+        <div class="hero-cite-src">— Why CSR exists</div>
+      </div>
+
+      <div class="container hero-intro">
+        <p class="about-dropcap">
+          <span class="dropcap-letter">C</span>SR is a neutral platform that helps Cambodian startups get discovered and helps partners understand the country's innovation landscape. It is not an association, government body, or investment fund — it exists to make the ecosystem visible to the people building it, investing in it, and supporting it.
+        </p>
+        <p class="about-body">
+          But CSR doesn't end at the directory. Founders get storytelling that reaches sponsors and international partners, and the ecosystem gets reports, mapping, and insight that most of it currently only tracks informally.
+        </p>
+      </div>
+
+      <div class="container hero-stats">
+        <div class="hero-stat"><div class="hero-stat-num">256</div><div class="hero-stat-label">Registered startups</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">245</div><div class="hero-stat-label">Ecosystem organizations</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">$9M</div><div class="hero-stat-label">Cumulative investment</div></div>
+        <div class="hero-stat"><div class="hero-stat-num">51/100</div><div class="hero-stat-label">SEPI score — "Emerging Ecosystem"</div></div>
+      </div>
+      <p class="hero-stats-source">Source: National Strategy on Startup Development 2026–2030, Royal Government of Cambodia (data as of May 2026)</p>
+
+      <a class="hero-cue" href="#feature">⌄</a>
+      <p class="microcopy center">Demo prototype operated by Toptimize Co., Ltd. for desirability testing.</p>
     </section>
 
     <!-- <div class="wave-divider" aria-hidden="true" style="--divider-bg:#1e293b; --divider-fill:var(--white);">
@@ -76,14 +100,15 @@
       </svg>
     </div> -->
     <section class="feature" id="feature">
+  <p class="container feature-eyebrow">Startups already proving the model</p>
   <div class="container feature-story">
 
     <!-- pinned card -->
     <div class="feature-sticky">
       <div class="feature-card" id="featureCard">
         <span class="feature-tag" id="featureTag">FinTech</span>
-        <h3 id="featureName">Sample Startup A</h3>
-        <p id="featureDesc">Mobile payments for underserved merchants across Phnom Penh.</p>
+        <h3 id="featureName">BanhJi</h3>
+        <p id="featureDesc">Selected from 127 global applicants for the Asian Development Bank's Catapult: Inclusion SEA accelerator (2026), recognized for advancing financial inclusion in Southeast Asia.</p>
       </div>
     </div>
 
@@ -91,102 +116,169 @@
     <div class="feature-list">
       <div class="feature-item active"
            data-tag="FinTech"
-           data-name="Sample Startup A"
-           data-desc="Mobile payments for underserved merchants across Phnom Penh.">
-        Sample Startup A
+           data-name="BanhJi"
+           data-desc="Selected from 127 global applicants for the Asian Development Bank's Catapult: Inclusion SEA accelerator (2026), recognized for advancing financial inclusion in Southeast Asia.">
+        BanhJi
       </div>
       <div class="feature-item"
-           data-tag="AgriTech"
-           data-name="Sample Startup B"
-           data-desc="Supply chain tracking for smallholder rice farmers.">
-        Sample Startup B
-      </div>
-      <div class="feature-item"
-           data-tag="EdTech"
-           data-name="Sample Startup C"
-           data-desc="Khmer-language learning tools for rural schools.">
-        Sample Startup C
-      </div>
-      <div class="feature-item"
-           data-tag="HealthTech"
-           data-name="Sample Startup D"
-           data-desc="Telehealth access for underserved provinces.">
-        Sample Startup D
+           data-tag="Exit"
+           data-name="Nham24"
+           data-desc="Acquired by Grab — cited in the National Strategy on Startup Development 2026–2030 as a landmark exit that positively impacted the wider ecosystem.">
+        Nham24
       </div>
     </div>
   </div>
+    <p class="container feature-source">Source: National Strategy on Startup Development 2026–2030, Royal Government of Cambodia.</p>
     <div class="feature-cta">
     <a class="feature-cta-link" href="startups.html">View all startups <span class="btn-arrow">›</span></a>
   </div>
 </section>
 
-<section class="section about-editorial">
-  <div class="container about-editorial-inner">
-    <p class="about-dropcap">
-      <span class="dropcap-letter">C</span>SR is a neutral platform that helps Cambodian startups get discovered and helps partners understand the country's innovation landscape. It is not an association, government body, or investment fund — it exists to make the ecosystem visible to the people building it, investing in it, and supporting it.
-    </p>
-    <p class="about-body">
-      But CSR doesn't end at the directory. Founders get storytelling that reaches sponsors and international partners, and the ecosystem gets reports, mapping, and insight that most of it currently only tracks informally.
-    </p>
-  </div>
-
-  <div class="about-photo-grid">
-    <div class="about-photo"><img src="images/meeting.png" alt="Founders collaborating"></div>
-    <div class="about-photo"><img src="images/photo2.png" alt="Ecosystem event"></div>
-    <div class="about-photo"><img src="images/photo3.png" alt="Startup team working"></div>
-    <div class="about-photo"><img src="images/photo4.png" alt="Partner discussion"></div>
-    <div class="about-photo"><img src="images/photo5.png" alt="Founders presenting"></div>
-  </div>
-</section>
-
-    <section class="section light">
+    <section class="section light pillars" id="pillars">
       <div class="container">
         <div class="section-heading center">
-          <h2>Platform pillars</h2>
+          <h2>What CSR actually does</h2>
         </div>
-        <div class="card-grid three">
-          <article class="info-card"><span class="pillar-num">01</span><h3>Startup Profiles & Mapping</h3><p>Curated startup profiles across sectors, stages, regions, founders, funding status, and support needs.</p></article>
-          <article class="info-card"><span class="pillar-num">02</span><h3>Ecosystem Reports & Insights</h3><p>Annual and thematic reports highlighting trends, gaps, investment signals, and partnership opportunities.</p></article>
-          <article class="info-card"><span class="pillar-num">03</span><h3>Founder & Innovation Stories</h3><p>Positive, credible storytelling that helps Cambodian founders reach sponsors, investors, and international partners.</p></article>
-        </div>
-      </div>
-    </section>
 
-    <section class="section light" id="ecosystem">
-      <div class="container">
-        <div class="section-heading split">
-          <div>
-            <h2>Who makes the ecosystem work?</h2>
-            <p class="muted">A categorized map of Cambodia's startup ecosystem actors, for the MVP. The next version can become a searchable, self-updating ecosystem database.</p>
-          </div>
-          <span class="badge">Sample data</span>
+        <div class="pillars-tabs" role="tablist">
+          <button class="pillars-tab active" type="button" role="tab" aria-selected="true" data-panel="profiles">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            Startup Profiles
+          </button>
+          <button class="pillars-tab" type="button" role="tab" aria-selected="false" data-panel="reports">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="20" x2="4" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="20" y1="20" x2="20" y2="14"/></svg>
+            Ecosystem Reports
+          </button>
+          <button class="pillars-tab" type="button" role="tab" aria-selected="false" data-panel="stories">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a2 2 0 0 0 2 2h1l3 5V6l-3 5H5a2 2 0 0 0-2 2z"/><path d="M13 8a4 4 0 0 1 0 8"/><path d="M17 5a8 8 0 0 1 0 14"/></svg>
+            Founder Stories
+          </button>
         </div>
-        <div class="eco-scroll-track" id="ecoScrollTrack">
-          <div class="eco-chart-sticky">
-            <div class="eco-chart-row" id="ecoChartRow">
-              <div class="eco-donut-wrap">
-                <svg id="ecoDonutSvg" viewBox="0 0 300 300"></svg>
-                <div class="eco-center-label">
-                  <div class="num" id="ecoTotalNum">0</div>
-                  <div class="cap">Organization Mapped</div>
-                </div>
-              </div>
-              <div class="eco-info-card" id="ecoInfoCard">
-                <p class="hint">Hover a slice for a quick look. Click a slice to see the full list of organizations.</p>
-              </div>
+
+        <div class="pillars-panel-wrap">
+          <div class="pillars-panel active" data-panel="profiles">
+            <div class="pillars-panel-copy">
+              <span class="badge">01 · Discovery</span>
+              <h3>Startup Profiles & Mapping</h3>
+              <p>Curated startup profiles across sectors, stages, regions, founders, funding status, and support needs.</p>
+              <a class="button primary" href="startups.html">View the directory <span class="btn-arrow">›</span></a>
             </div>
-            <div class="eco-legend" id="ecoLegend"></div>
+            <div class="pillars-panel-media"><img src="images/meeting.png" alt="Founders reviewing a startup profile together"></div>
+          </div>
+
+          <div class="pillars-panel" data-panel="reports">
+            <div class="pillars-panel-copy">
+              <span class="badge">02 · Intelligence</span>
+              <h3>Ecosystem Reports & Insights</h3>
+              <p>Annual and thematic reports highlighting trends, gaps, investment signals, and partnership opportunities.</p>
+              <a class="button primary" href="#insights">See sample insights <span class="btn-arrow">›</span></a>
+            </div>
+            <div class="pillars-panel-media"><img src="images/photo4.png" alt="Partners discussing ecosystem data"></div>
+          </div>
+
+          <div class="pillars-panel" data-panel="stories">
+            <div class="pillars-panel-copy">
+              <span class="badge">03 · Storytelling</span>
+              <h3>Founder & Innovation Stories</h3>
+              <p>Positive, credible storytelling that helps Cambodian founders reach sponsors, investors, and international partners.</p>
+              <a class="button primary" href="#submit">Submit your startup <span class="btn-arrow">›</span></a>
+            </div>
+            <div class="pillars-panel-media"><img src="images/photo2.png" alt="Founders presenting their story"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <div class="wave-divider" aria-hidden="true" style="--divider-bg:var(--light); --divider-fill:var(--white);">
-      <svg viewBox="0 0 1440 64" preserveAspectRatio="none">
-        <path class="fill" d="M0,30 C360,66 1080,-8 1440,30 L1440,64 L0,64 Z"/>
-        <path class="hairline" d="M0,30 C360,66 1080,-8 1440,30"/>
-      </svg>
-    </div>
+    <section class="section light orbit-ecosystem" id="ecosystem">
+      <div class="container">
+        <div class="section-heading center">
+          <h2>Who makes the ecosystem work?</h2>
+          <p class="muted">Roughly 245 organizations support Cambodia's 256 registered startups, across 10 kinds of actors.</p>
+        </div>
+      </div>
+
+      <div class="orbit-stage">
+        <canvas id="orbitSphere" class="orbit-sphere" aria-hidden="true"></canvas>
+
+        <div class="orbit-ring orbit-ring-1">
+          <div class="orbit-icon" style="--start-angle:0deg; --duration:18s;">
+            <div class="orbit-icon-bubble" style="--eco-color:#0a0a0a; --counter-offset:0deg; --duration:18s;" title="Ministries and Institutions">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="21" x2="21" y2="21"/><line x1="5" y1="21" x2="5" y2="10"/><line x1="9" y1="21" x2="9" y2="10"/><line x1="15" y1="21" x2="15" y2="10"/><line x1="19" y1="21" x2="19" y2="10"/><polygon points="12 3 20 9 4 9"/></svg>
+            </div>
+          </div>
+          <div class="orbit-icon" style="--start-angle:120deg; --duration:18s;">
+            <div class="orbit-icon-bubble" style="--eco-color:#262626; --counter-offset:-120deg; --duration:18s;" title="Investors">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 14 15 20 7"/><polyline points="14 7 20 7 20 13"/></svg>
+            </div>
+          </div>
+          <div class="orbit-icon" style="--start-angle:240deg; --duration:18s;">
+            <div class="orbit-icon-bubble" style="--eco-color:#404040; --counter-offset:-240deg; --duration:18s;" title="Incubators and Accelerators">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 16 10 8 10"/><rect x="9" y="10" width="6" height="7" rx="1"/><line x1="10" y1="21" x2="8" y2="17"/><line x1="14" y1="21" x2="16" y2="17"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-ring orbit-ring-2">
+          <div class="orbit-icon orbit-icon-ccw" style="--start-angle:0deg; --duration:24s;">
+            <div class="orbit-icon-bubble orbit-icon-bubble-ccw" style="--eco-color:#5c5c5c; --counter-offset:0deg; --duration:24s;" title="Academic Institutions">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 4 22 9 12 14 2 9"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>
+            </div>
+          </div>
+          <div class="orbit-icon orbit-icon-ccw" style="--start-angle:120deg; --duration:24s;">
+            <div class="orbit-icon-bubble orbit-icon-bubble-ccw" style="--eco-color:#7a6152; --counter-offset:-120deg; --duration:24s;" title="Co-Working Spaces">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1"/><line x1="9" y1="8" x2="9" y2="8"/><line x1="15" y1="8" x2="15" y2="8"/><line x1="9" y1="14" x2="9" y2="14"/><line x1="15" y1="14" x2="15" y2="14"/></svg>
+            </div>
+          </div>
+          <div class="orbit-icon orbit-icon-ccw" style="--start-angle:240deg; --duration:24s;">
+            <div class="orbit-icon-bubble orbit-icon-bubble-ccw" style="--eco-color:#8a5a34; --counter-offset:-240deg; --duration:24s;" title="Media">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9a8 8 0 0 1 14 0"/><path d="M8 12a4 4 0 0 1 8 0"/><circle cx="12" cy="16" r="1.6"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-ring orbit-ring-3">
+          <div class="orbit-icon" style="--start-angle:0deg; --duration:30s;">
+            <div class="orbit-icon-bubble" style="--eco-color:#b8621f; --counter-offset:0deg; --duration:30s;" title="Communities and Associations">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="3"/><path d="M3 20c0-3.5 2.5-6 6-6s6 2.5 6 6"/><circle cx="17" cy="8" r="2.5"/><path d="M14 20c.3-2.8 2-5 4.5-5s4.2 2 4.5 5" opacity=".6"/></svg>
+            </div>
+          </div>
+          <div class="orbit-icon" style="--start-angle:180deg; --duration:30s;">
+            <div class="orbit-icon-bubble" style="--eco-color:#d9691c; --counter-offset:-180deg; --duration:30s;" title="Corporates">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><line x1="3" y1="12" x2="21" y2="12"/></svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="orbit-ring orbit-ring-4">
+          <div class="orbit-icon orbit-icon-ccw" style="--start-angle:0deg; --duration:36s;">
+            <div class="orbit-icon-bubble orbit-icon-bubble-ccw" style="--eco-color:#f26625; --counter-offset:0deg; --duration:36s;" title="Development Partners">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9-9c-1.3-3 1-6 4-6 2 0 3.5 1.2 5 3 1.5-1.8 3-3 5-3 3 0 5.3 3 4 6-2 4.5-9 9-9 9z"/></svg>
+            </div>
+          </div>
+          <div class="orbit-icon orbit-icon-ccw" style="--start-angle:180deg; --duration:36s;">
+            <div class="orbit-icon-bubble orbit-icon-bubble-ccw" style="--eco-color:#ff8f45; --counter-offset:180deg; --duration:36s;" title="Service Providers">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 20c0-4 3-7 7-7"/><polyline points="15 15 17.5 17.5 22 12"/></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="orbit-legend">
+          <li><span class="sw" style="background:#0a0a0a"></span>Ministries and Institutions</li>
+          <li><span class="sw" style="background:#262626"></span>Investors</li>
+          <li><span class="sw" style="background:#404040"></span>Incubators and Accelerators</li>
+          <li><span class="sw" style="background:#5c5c5c"></span>Academic Institutions</li>
+          <li><span class="sw" style="background:#7a6152"></span>Co-Working Spaces</li>
+          <li><span class="sw" style="background:#8a5a34"></span>Media</li>
+          <li><span class="sw" style="background:#b8621f"></span>Communities and Associations</li>
+          <li><span class="sw" style="background:#d9691c"></span>Corporates</li>
+          <li><span class="sw" style="background:#f26625"></span>Development Partners</li>
+          <li><span class="sw" style="background:#ff8f45"></span>Service Providers</li>
+        </ul>
+        <p class="orbit-source">Actor categories and figures: <em>National Strategy on Startup Development 2026–2030</em>, Royal Government of Cambodia / Techo Startup Center.</p>
+      </div>
+    </section>
 
     <section class="section" id="editorial-board">
       <div class="container">
@@ -196,7 +288,7 @@
           <span class="badge" style="margin-top:14px; display:inline-block;">Sample content</span>
         </div>
         <div class="team-grid">
-          <article class="team-card" style="--tint1:#0f172a;--tint2:#1e3a8a;">
+          <article class="team-card" style="--tint1:#0a0a0a;--tint2:#3a3a37;">
             <div class="team-photo">
               <span class="team-avatar">SC</span>
               <div class="team-photo-text">
@@ -206,7 +298,7 @@
               </div>
             </div>
           </article>
-          <article class="team-card" style="--tint1:#1d4ed8;--tint2:#0891b2;">
+          <article class="team-card" style="--tint1:#c94f18;--tint2:#f26522;">
             <div class="team-photo">
               <span class="team-avatar">SR</span>
               <div class="team-photo-text">
@@ -216,7 +308,7 @@
               </div>
             </div>
           </article>
-          <article class="team-card" style="--tint1:#0d9488;--tint2:#0f172a;">
+          <article class="team-card" style="--tint1:#262624;--tint2:#5c5c58;">
             <div class="team-photo">
               <span class="team-avatar">SP</span>
               <div class="team-photo-text">
@@ -226,7 +318,7 @@
               </div>
             </div>
           </article>
-          <article class="team-card" style="--tint1:#92400e;--tint2:#f59e0b;">
+          <article class="team-card" style="--tint1:#8a3f14;--tint2:#f26522;">
             <div class="team-photo">
               <span class="team-avatar">SF</span>
               <div class="team-photo-text">
@@ -271,68 +363,81 @@
     <section class="section sponsor" id="partners">
       <div class="container">
         <div class="sponsor-intro">
-          <div class="partner-mosaic">
-          <div class="partner-mosaic-head">
-            <h2 class="center">Our Founding Partners</h2>
+          <div class="partner-marquee-section">
+            <div class="partner-marquee-head">
+              <div class="partner-marquee-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5 4 19"/><path d="M4 19v-4"/><path d="M4 19h4"/><path d="M15.5 9.5 20 5"/><path d="M20 5v4"/><path d="M20 5h-4"/><path d="M9 15a4 4 0 1 1 6-6"/></svg>
+              </div>
+              <h2 class="center partner-marquee-heading">
+                Our Founding Partners
+                <svg class="partner-marquee-doodle" viewBox="0 0 108 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <path d="M4 30C20 8 40 6 54 20C68 34 86 12 104 6" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
+                </svg>
+              </h2>
+              <p class="center">We are inviting a limited number of organizations to become Founding Partners of CSR — helping build a neutral, credible platform for startup visibility and ecosystem intelligence, while getting early visibility into Cambodia's innovation pipeline before it goes regional.</p>
+            </div>
+
+            <div class="partner-marquee-wrap">
+              <div class="partner-marquee-fade fade-l" aria-hidden="true"></div>
+              <div class="partner-marquee-fade fade-r" aria-hidden="true"></div>
+              <div class="partner-marquee-track" id="partnerMosaic">
+                <div class="partner-card">
+                  <div class="partner-card-mark" style="--tint1:#0a0a0a;--tint2:#3a3a37;">MC</div>
+                  <div class="partner-card-body"><h3>Mekong Capital Partners</h3><span class="partner-card-tag">Slot 01 · Confirmed</span></div>
+                </div>
+                <div class="partner-card">
+                  <div class="partner-card-mark" style="--tint1:#c94f18;--tint2:#f26522;">EV</div>
+                  <div class="partner-card-body"><h3>Emerald Ventures</h3><span class="partner-card-tag">Slot 02 · Confirmed</span></div>
+                </div>
+                <div class="partner-card">
+                  <div class="partner-card-mark open">?</div>
+                  <div class="partner-card-body"><h3>Your organization</h3><span class="partner-card-tag open">Slot 03 · Open</span></div>
+                </div>
+                <div class="partner-card" aria-hidden="true">
+                  <div class="partner-card-mark" style="--tint1:#0a0a0a;--tint2:#3a3a37;">MC</div>
+                  <div class="partner-card-body"><h3>Mekong Capital Partners</h3><span class="partner-card-tag">Slot 01 · Confirmed</span></div>
+                </div>
+                <div class="partner-card" aria-hidden="true">
+                  <div class="partner-card-mark" style="--tint1:#c94f18;--tint2:#f26522;">EV</div>
+                  <div class="partner-card-body"><h3>Emerald Ventures</h3><span class="partner-card-tag">Slot 02 · Confirmed</span></div>
+                </div>
+                <div class="partner-card" aria-hidden="true">
+                  <div class="partner-card-mark open">?</div>
+                  <div class="partner-card-body"><h3>Your organization</h3><span class="partner-card-tag open">Slot 03 · Open</span></div>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="mosaic-grid" id="partnerMosaic">
-            <div class="mosaic-tile offset-a">
-              <span class="mosaic-mark">MC</span>
-              <span class="mosaic-name">Mekong Capital Partners</span>
-              <span class="mosaic-tag">Slot 01 · Confirmed</span>
-            </div>
-            <div class="mosaic-tile offset-b">
-              <span class="mosaic-mark">EV</span>
-              <span class="mosaic-name">Emerald Ventures</span>
-              <span class="mosaic-tag">Slot 02 · Confirmed</span>
-            </div>
-            <div class="mosaic-tile offset-c open">
-              <span class="mosaic-mark">?</span>
-              <span class="mosaic-name">Your organization</span>
-              <span class="mosaic-tag">Slot 03 · Open</span>
-            </div>
-          </div>
-        </div>
-          <p class="center">We are inviting a limited number of organizations to become Founding Partners of CSR — helping build a neutral, credible platform for startup visibility and ecosystem intelligence, while getting early visibility into Cambodia’s innovation pipeline before it goes regional.</p>
         </div>
 
-        <div class="sponsor-grid-main">
-          <div class="sponsor-benefits">
+        <div class="pricing-section">
+          <div class="pricing-section-head">
             <h3>What Founding Partners get</h3>
-            <div class="benefit-grid">
-              <div class="benefit-card">
-                <span class="benefit-num">01</span>
-                <h4>Brand visibility</h4>
-                <p>Founding Partner recognition on the CSR homepage and in the Cambodia Startup Review Report.</p>
-              </div>
-              <div class="benefit-card">
-                <span class="benefit-num">02</span>
-                <h4>Ecosystem access</h4>
-                <p>A seat at a co-branded, invite-only ecosystem roundtable with founders, investors, and partners.</p>
-              </div>
-              <div class="benefit-card">
-                <span class="benefit-num">03</span>
-                <h4>Early positioning</h4>
-                <p>Founding-tier association with CSR before public launch and any future regional expansion.</p>
-              </div>
-              <div class="benefit-card">
-                <span class="benefit-num">04</span>
-                <h4>Editorial integrity</h4>
-                <p>Clear separation between sponsorship and editorial content — your credibility stays protected.</p>
-              </div>
-            </div>
+            <p class="muted">One tier, deliberately — every Founding Partner gets the same seat at the table.</p>
           </div>
-          <div class="offer-card">
-            <h3>USD 6,000 / year</h3>
-            <p>Limited to the first 3 partners during MVP validation.</p>
-            <ul class="check-list">
-              <li>Founding Partner recognition on CSR homepage</li>
-              <li>Visibility in Cambodia Startup Review Report</li>
-              <li>Co-branded invite-only ecosystem roundtable</li>
-              <li>Early association before regional expansion</li>
-              <li>Clear sponsor/editorial separation</li>
+
+          <div class="pricing-card">
+            <div class="pricing-card-badge">🔥 Limited to 3 partners</div>
+            <h4 class="pricing-card-tier">Founding Partner</h4>
+
+            <div class="pricing-card-price">
+              <span class="pricing-card-currency">$</span><span class="pricing-card-num" id="pricingCardNum" data-target="6000">0</span>
+              <span class="pricing-card-period">/ year</span>
+            </div>
+            <p class="pricing-card-desc">Limited to the first 3 partners during MVP validation.</p>
+
+            <ul class="pricing-card-features">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Founding Partner recognition on the CSR homepage</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Visibility in the Cambodia Startup Review Report</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Co-branded, invite-only ecosystem roundtable seat</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Founding-tier positioning before regional expansion</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>Clear separation between sponsorship and editorial content</li>
             </ul>
-            <a class="button primary full" href="#submit" data-tab-link="partnerForm">Request Partnership Discussion</a>
+
+            <a class="pricing-card-cta" href="#submit" data-tab-link="partnerForm">
+              Request Partnership Discussion
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
           </div>
         </div>
       </div>

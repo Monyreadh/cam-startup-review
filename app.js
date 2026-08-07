@@ -77,8 +77,10 @@ const insights = [
     summary: 'A neutral platform can help partners see trends, gaps, and opportunities beyond informal networks.',
     body: [
       'Cambodia\u2019s startup ecosystem has grown quickly over the last few years, but most of what happens inside it is still tracked informally \u2014 through personal networks, scattered social posts, and word of mouth rather than any shared source of record.',
+      'The numbers make the case on their own. As of May 2026, only 256 startups have registered on the government\u2019s Startup Cambodia Digital Platform, supported by roughly 245 ecosystem organizations \u2014 and the country\u2019s Startup Ecosystem Performance Index sits at 51 out of 100, officially classifying Cambodia as an "Emerging Ecosystem." Cambodia also climbed to 105th in the 2025 Global Startup Ecosystem Index, up 7 spots \u2014 real progress, but still early.',
       'That makes it hard for founders to get discovered, hard for sponsors and investors to see the full picture, and hard for the ecosystem to tell its own story to a regional or global audience.',
-      'A neutral, non-political platform that simply maps who exists and what is happening \u2014 without picking winners \u2014 can close that visibility gap for everyone at once.'
+      'A neutral, non-political platform that simply maps who exists and what is happening \u2014 without picking winners \u2014 can close that visibility gap for everyone at once.',
+      'Figures above: National Strategy on Startup Development 2026\u20132030, Royal Government of Cambodia / Techo Startup Center.'
     ]
   },
   {
@@ -112,15 +114,16 @@ const insights = [
   {
     title: 'Reading the Early Signals in Cambodia\u2019s Funding Landscape',
     category: 'Investor Perspective',
-    author: 'Sample Contributor',
+    author: 'CSR Editorial Team',
     date: 'Apr 3, 2026',
     readTime: '4 min read',
     tags: ['Investor Perspective', 'Funding'],
-    summary: 'Placeholder analysis of where early-stage capital is starting to concentrate.',
+    summary: 'The real, sourced numbers behind Cambodia\u2019s early-stage funding gap \u2014 and why it persists.',
     body: [
-      'This is a placeholder investor-perspective piece for prototype testing.',
-      'In production, this space would carry commentary from active local or regional investors on where they are seeing deal flow and what stages are hardest to fund.',
-      'The goal is to give founders a sense of the funding landscape without needing insider access to investor networks.'
+      'Cambodia\u2019s startup funding is still small and concentrated at the earliest stages. Equity investment in local startups totaled approximately USD 7.2 million between 2023 and 2025, while seed funding and support-program grants recorded in 2025 alone amounted to roughly USD 525,000 (about KHR 2.1 billion). Across the ecosystem overall, cumulative investment capital remains around USD 9 million \u2014 small by regional standards.',
+      'The gap shows up clearly in global benchmarks too: in the 2025 Global Innovation Index, Cambodia ranked a respectable 29th out of 139 countries on market sophistication overall, but fell to 116th specifically on the investment sub-indicator \u2014 a sign that capital, more than market opportunity, is the binding constraint.',
+      'Most startups still rely on personal funds, loans from close associates, and ESO grants to get through the ideation and prototype stages, with venture capital only entering meaningfully once a startup reaches the operation stage and formally registers. Notable proof that later-stage capital does arrive: BanhJi, a Cambodian FinTech company, was one of 127 global applicants selected for the ADB-backed Catapult: Inclusion SEA accelerator in 2026.',
+      'Source: National Strategy on Startup Development 2026\u20132030, Royal Government of Cambodia / Techo Startup Center.'
     ]
   },
   {
@@ -448,10 +451,10 @@ function initEcosystemChart() {
   });
 }
 const insightTints = [
-  ['#0f172a', '#1e3a8a'],
-  ['#1d4ed8', '#0891b2'],
-  ['#0d9488', '#0f172a'],
-  ['#92400e', '#f59e0b']
+  ['#0a0a0a', '#3a3a37'],
+  ['#c94f18', '#f26522'],
+  ['#262624', '#5c5c58'],
+  ['#8a3f14', '#f26522']
 ];
 
 function renderInsights() {
@@ -892,4 +895,124 @@ if (searchInput) {
   });
 
   popObserver.observe(featureSection);
+})();
+
+(function () {
+  const tabs = document.querySelectorAll('.pillars-tab');
+  const panels = document.querySelectorAll('.pillars-panel');
+  if (!tabs.length || !panels.length) return;
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const target = tab.dataset.panel;
+      tabs.forEach(t => {
+        t.classList.toggle('active', t === tab);
+        t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+      });
+      panels.forEach(p => p.classList.toggle('active', p.dataset.panel === target));
+      trackEvent('pillars_tab_click', { tab: target });
+    });
+  });
+})();
+
+// Ecosystem map centerpiece: a rotating particle sphere drawn on canvas,
+// standing in for the orbiting rings' "planet" — no 3D library, just points
+// distributed on a sphere (Fibonacci spacing) and rotated each frame.
+(function () {
+  const canvas = document.getElementById('orbitSphere');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const POINT_COUNT = 140;
+  const points = [];
+  for (let i = 0; i < POINT_COUNT; i++) {
+    const y = 1 - (i / (POINT_COUNT - 1)) * 2;
+    const radiusAtY = Math.sqrt(Math.max(0, 1 - y * y));
+    const theta = i * Math.PI * (3 - Math.sqrt(5)); // golden angle
+    points.push([Math.cos(theta) * radiusAtY, y, Math.sin(theta) * radiusAtY]);
+  }
+
+  let size = 0;
+  function resize() {
+    const stage = canvas.closest('.orbit-stage');
+    if (!stage) return;
+    const isSmall = window.innerWidth < 520;
+    size = isSmall ? 130 : window.innerWidth < 768 ? 170 : 230;
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = size * dpr;
+    canvas.height = size * dpr;
+    canvas.style.width = size + 'px';
+    canvas.style.height = size + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  let angle = 0;
+  function draw() {
+    const cx = size / 2, cy = size / 2, r = size / 2 - 4;
+    ctx.clearRect(0, 0, size, size);
+
+    const cos = Math.cos(angle), sin = Math.sin(angle);
+    const projected = points
+      .map(([x, y, z]) => [x * cos - z * sin, y, x * sin + z * cos])
+      .sort((a, b) => a[2] - b[2]);
+
+    projected.forEach(([x, y, z]) => {
+      const depth = (z + 1) / 2; // 0 (back) .. 1 (front)
+      const radius = 0.8 + depth * 1.8;
+      const alpha = 0.2 + depth * 0.65;
+      ctx.beginPath();
+      ctx.arc(cx + x * r, cy + y * r, radius, 0, Math.PI * 2);
+      ctx.fillStyle = depth > 0.55
+        ? `rgba(242, 101, 34, ${alpha})`
+        : `rgba(10, 10, 10, ${alpha * 0.75})`;
+      ctx.fill();
+    });
+
+    if (!reduceMotion) angle += 0.0035;
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+
+// Founding Partner pricing card: count the price up from 0 once it scrolls
+// into view, standing in for the reference component's NumberFlow animation.
+(function () {
+  const el = document.getElementById('pricingCardNum');
+  if (!el) return;
+  const target = Number(el.dataset.target || 0);
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function setValue(n) {
+    el.textContent = Math.round(n).toLocaleString('en-US');
+  }
+
+  if (reduceMotion) {
+    setValue(target);
+    return;
+  }
+
+  function animate() {
+    const duration = 1100;
+    const start = performance.now();
+    function tick(now) {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      setValue(target * eased);
+      if (t < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        animate();
+        observer.unobserve(el);
+      }
+    });
+  }, { threshold: 0.4 });
+  observer.observe(el);
 })();
