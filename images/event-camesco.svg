@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Entrepreneurship conference illustration</title><desc id="desc">A conference stage with a speaker, audience and an ecosystem network graphic.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#1a522b"/><stop offset="1" stop-color="#56319b"/></linearGradient><pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#fff" stroke-opacity=".08" stroke-width="2"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/><circle cx="1230" cy="170" r="260" fill="#ffca26" opacity=".18"/>
+<rect x="560" y="115" width="780" height="470" rx="26" fill="#d4fd73"/><rect x="595" y="150" width="710" height="400" rx="18" fill="#fff"/>
+<g fill="none" stroke="#1a522b" stroke-width="13" stroke-linecap="round"><path d="M760 340 935 250l185 90-185 115zM760 340v105l175 105V455M1120 340v105L935 550"/></g><g fill="#56319b"><circle cx="760" cy="340" r="30"/><circle cx="935" cy="250" r="30"/><circle cx="1120" cy="340" r="30"/><circle cx="935" cy="455" r="30"/></g>
+<path d="M0 690h1600v210H0Z" fill="#000" opacity=".2"/><path d="M0 810c110-86 220-86 330 0s220 86 330 0 220-86 330 0 220 86 330 0 220-86 280-40v130H0Z" fill="#000" opacity=".55"/>
+<g fill="#000"><circle cx="160" cy="720" r="36"/><circle cx="370" cy="740" r="42"/><circle cx="1250" cy="710" r="40"/><circle cx="1460" cy="735" r="36"/></g>
+<path d="M390 690h270l70 130H320Z" fill="#ffca26"/><rect x="410" y="565" width="230" height="125" rx="12" fill="#56319b"/><circle cx="525" cy="490" r="48" fill="#ffca26"/><path d="M472 555h106l58 160H420Z" fill="#d4fd73"/><path d="M470 535h110v24H470Z" fill="#000"/>
+<path d="M0 850h1600" stroke="#fff" stroke-opacity=".5" stroke-width="4"/>
+</svg>

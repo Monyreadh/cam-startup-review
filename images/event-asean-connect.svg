@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Startup networking illustration</title><desc id="desc">People and connected nodes representing regional startup connections.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#d4fd73"/><stop offset="1" stop-color="#ffca26"/></linearGradient><pattern id="dots" width="46" height="46" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.4" fill="#1a522b" opacity=".18"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#dots)"/><circle cx="800" cy="420" r="330" fill="#fff" opacity=".42"/>
+<g fill="none" stroke="#56319b" stroke-width="10" stroke-linecap="round" opacity=".8"><path d="M800 420 420 245M800 420l390-180M800 420 380 620M800 420l440 205M800 420v-305M420 245 250 400M1190 240l170 140M380 620l130 150M1240 625l-70 140"/></g>
+<g fill="#fff" stroke="#1a522b" stroke-width="10"><circle cx="800" cy="420" r="92"/><circle cx="420" cy="245" r="50"/><circle cx="1190" cy="240" r="50"/><circle cx="380" cy="620" r="50"/><circle cx="1240" cy="625" r="50"/><circle cx="800" cy="115" r="42"/></g>
+<g fill="#56319b"><path d="M747 478c8-74 28-100 53-100s47 26 54 100z"/><circle cx="800" cy="350" r="31"/><path d="M384 286c8-42 20-57 36-57s30 15 37 57z"/><circle cx="420" cy="213" r="20"/><path d="M1154 281c8-42 20-57 36-57s30 15 37 57z"/><circle cx="1190" cy="208" r="20"/></g>
+<g fill="#1a522b"><path d="M337 664c8-42 20-57 36-57s30 15 37 57z"/><circle cx="373" cy="591" r="20"/><path d="M1197 669c8-42 20-57 36-57s30 15 37 57z"/><circle cx="1233" cy="596" r="20"/></g>
+<g fill="#ffca26" stroke="#1a522b" stroke-width="7"><circle cx="250" cy="400" r="26"/><circle cx="1360" cy="380" r="26"/><circle cx="510" cy="770" r="26"/><circle cx="1170" cy="765" r="26"/></g>
+<path d="M0 830c170-95 340-95 510 0s340 95 510 0 350-105 580 8v62H0Z" fill="#1a522b"/><path d="M160 840h1280" stroke="#fff" stroke-opacity=".42" stroke-width="4"/>
+</svg>

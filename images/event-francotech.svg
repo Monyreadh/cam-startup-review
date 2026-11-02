@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Innovation competition illustration</title><desc id="desc">An abstract competition stage with an idea screen and audience.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#56319b"/><stop offset="1" stop-color="#1a522b"/></linearGradient><pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2"/></pattern></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/><circle cx="1240" cy="180" r="290" fill="#d4fd73" opacity=".12"/><circle cx="300" cy="250" r="130" fill="#ffca26" opacity=".14"/>
+<path d="M0 720 420 575l315 90 330-155 535 185v205H0Z" fill="#000" opacity=".24"/>
+<rect x="405" y="130" width="800" height="465" rx="28" fill="#fff" opacity=".96"/><rect x="440" y="165" width="730" height="395" rx="16" fill="#1a522b"/>
+<path d="M510 430c70-95 130-95 195 0s120 95 190 0 125-95 200 0" fill="none" stroke="#d4fd73" stroke-width="16" stroke-linecap="round"/><circle cx="610" cy="310" r="35" fill="#ffca26"/><circle cx="895" cy="280" r="50" fill="#56319b" stroke="#fff" stroke-width="12"/><circle cx="1060" cy="390" r="30" fill="#ffca26"/><path d="M610 345v85m285-100v100m165-10v50" stroke="#fff" stroke-opacity=".8" stroke-width="9" stroke-linecap="round"/>
+<path d="M760 595v65m90-65v65m-160 0h320l100 62H670Z" fill="#ffca26"/><path d="M0 850c90-90 170-90 250 0s160 50 230-10 150-60 220 10 170 80 260 0 180-60 260 0 180 80 380-20v70H0Z" fill="#000" opacity=".52"/><circle cx="260" cy="740" r="46" fill="#000"/><circle cx="460" cy="765" r="38" fill="#000"/><circle cx="1190" cy="750" r="44" fill="#000"/><circle cx="1390" cy="725" r="52" fill="#000"/>
+</svg>
