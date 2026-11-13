@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Cambodia’s startup ecosystem stakeholders, including startups, investors, incubators, support organizations and more.">
+  <title>Stakeholder Directory | Cambodia Startup Review</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a>
+      <button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+  <button class="menu-backdrop" id="menuBackdrop" type="button" aria-label="Close navigation" hidden></button>
+  <nav class="nav" id="nav" aria-label="Primary navigation" aria-hidden="true" inert>
+    <div class="drawer-head"><span class="drawer-kicker">Explore CSR</span><button class="drawer-close" id="closeMenu" type="button" aria-label="Close navigation">×</button></div>
+    <a class="drawer-link" data-nav-page href="index.html">Home</a>
+    <a class="drawer-link" data-nav-page href="about.html">About Us</a>
+    <a class="drawer-link" data-nav-page href="events.html">Events</a>
+    <a class="drawer-link" data-nav-page href="blogs.html">Blogs</a>
+    <div class="drawer-accordion">
+      <button class="drawer-section-toggle" id="stakeholderToggle" type="button" aria-controls="stakeholderNavLinks" aria-expanded="false"><span>Stakeholders</span><span class="drawer-chevron" aria-hidden="true">⌄</span></button>
+      <div class="stakeholder-subnav" id="stakeholderNavLinks" hidden></div>
+    </div>
+  </nav>
+  <main id="main-content" class="stakeholders-main">
+    <section class="page-hero"><div class="container page-hero-inner"><p class="csr-eyebrow">Cambodia startup ecosystem</p><h1>Stakeholder <em>directory.</em></h1><p class="page-lead">Find organizations and people supporting Cambodia’s startup community, all in one place.</p></div></section>
+    <section class="section stakeholder-directory-section" aria-labelledby="stakeholderCategoryTitle">
+      <div class="container">
+        <nav class="directory-category-nav" id="directoryCategoryTabs" aria-label="Stakeholder categories"></nav>
+        <div class="section-heading split stakeholder-heading"><div><p class="csr-eyebrow" id="stakeholderCategoryEyebrow">Directory</p><h2 id="stakeholderCategoryTitle">Stakeholders</h2><p class="stakeholder-intro" id="stakeholderCategoryIntro">Browse a category from Cambodia’s startup ecosystem directory.</p></div></div>
+        <div class="stakeholder-search-wrap">
+          <label class="stakeholder-search" for="stakeholderSearch">Search this category<input id="stakeholderSearch" type="search" placeholder="Search organizations or category"></label>
+          <p class="stakeholder-result-count" id="stakeholderResultCount" role="status" aria-live="polite"></p>
+        </div>
+        <div class="stakeholder-grid" id="stakeholderGrid"></div>
+        <p class="stakeholder-empty" id="stakeholderEmpty" hidden>No stakeholders match your search. Try another name or category.</p>
+        <noscript><p class="stakeholder-empty">Enable JavaScript to browse the stakeholder directory.</p></noscript>
+        <p class="source-note stakeholder-source-note">Directory listings are based on the supplied Cambodia Stakeholder Directory. Website links open the listed organization’s website in a new tab.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-grid"><div><strong>Cambodia Startup Review</strong><p>Stories and information from Cambodia’s startup ecosystem.</p></div><div><strong>Explore</strong><p><a href="index.html">Home</a> · <a href="about.html">About Us</a> · <a href="events.html">Events</a> · <a href="blogs.html">Blogs</a></p></div><div><strong>Our position</strong><p>An independent platform. Not an association, government body or investment fund.</p></div></div></footer>
+  <script src="stakeholder-categories.js" defer></script>
+  <script src="stakeholder-data.js" defer></script>
+  <script src="stakeholders.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

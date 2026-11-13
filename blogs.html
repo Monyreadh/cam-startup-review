@@ -6,7 +6,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
 </head><body>
-<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a><button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button><nav class="nav" id="nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="events.html">Events</a><a href="blogs.html" aria-current="page">Blogs</a></nav></div></header>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a>
+    <button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
+  </div>
+</header>
+<button class="menu-backdrop" id="menuBackdrop" type="button" aria-label="Close navigation" hidden></button>
+<nav class="nav" id="nav" aria-label="Primary navigation" aria-hidden="true" inert>
+  <div class="drawer-head"><span class="drawer-kicker">Explore CSR</span><button class="drawer-close" id="closeMenu" type="button" aria-label="Close navigation">×</button></div>
+  <a class="drawer-link" data-nav-page href="index.html">Home</a>
+  <a class="drawer-link" data-nav-page href="about.html">About Us</a>
+  <a class="drawer-link" data-nav-page href="events.html">Events</a>
+  <a class="drawer-link" data-nav-page href="blogs.html">Blogs</a>
+  <div class="drawer-accordion">
+    <button class="drawer-section-toggle" id="stakeholderToggle" type="button" aria-controls="stakeholderNavLinks" aria-expanded="false"><span>Stakeholders</span><span class="drawer-chevron" aria-hidden="true">⌄</span></button>
+    <div class="stakeholder-subnav" id="stakeholderNavLinks" hidden></div>
+  </div>
+</nav>
 <main id="main-content">
   <section class="page-hero"><div class="container page-hero-inner"><p class="csr-eyebrow">Stories &amp; perspectives</p><h1>Ideas and stories from Cambodia’s startup <em>community.</em></h1><p class="page-lead">Founder perspectives, startup milestones and reporting on the policies and developments shaping Cambodia’s innovation ecosystem.</p></div></section>
   <section class="section" aria-labelledby="blogs-title"><div class="container">
@@ -22,4 +39,4 @@
   </div></section>
 </main>
 <footer class="footer"><div class="container footer-grid"><div><strong>Cambodia Startup Review</strong><p>Stories and information from Cambodia’s startup ecosystem.</p></div><div><strong>Explore</strong><p><a href="index.html">Home</a> · <a href="about.html">About Us</a> · <a href="events.html">Events</a></p></div><div><strong>Our position</strong><p>An independent platform. Not an association, government body or investment fund.</p></div></div></footer>
-<script src="app.js"></script></body></html>
+<script src="stakeholder-categories.js"></script><script src="app.js"></script></body></html>

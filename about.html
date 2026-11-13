@@ -6,7 +6,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
 </head><body>
-<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a><button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button><nav class="nav" id="nav" aria-label="Primary navigation"><a href="index.html">Home</a><a href="about.html" aria-current="page">About Us</a><a href="events.html">Events</a><a href="blogs.html">Blogs</a></nav></div></header>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a>
+    <button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
+  </div>
+</header>
+<button class="menu-backdrop" id="menuBackdrop" type="button" aria-label="Close navigation" hidden></button>
+<nav class="nav" id="nav" aria-label="Primary navigation" aria-hidden="true" inert>
+  <div class="drawer-head"><span class="drawer-kicker">Explore CSR</span><button class="drawer-close" id="closeMenu" type="button" aria-label="Close navigation">×</button></div>
+  <a class="drawer-link" data-nav-page href="index.html">Home</a>
+  <a class="drawer-link" data-nav-page href="about.html">About Us</a>
+  <a class="drawer-link" data-nav-page href="events.html">Events</a>
+  <a class="drawer-link" data-nav-page href="blogs.html">Blogs</a>
+  <div class="drawer-accordion">
+    <button class="drawer-section-toggle" id="stakeholderToggle" type="button" aria-controls="stakeholderNavLinks" aria-expanded="false"><span>Stakeholders</span><span class="drawer-chevron" aria-hidden="true">⌄</span></button>
+    <div class="stakeholder-subnav" id="stakeholderNavLinks" hidden></div>
+  </div>
+</nav>
 <main id="main-content">
   <section class="page-hero"><div class="container page-hero-inner"><p class="csr-eyebrow">About Cambodia Startup Review</p><h1>Making Cambodia’s startup ecosystem <em>more visible.</em></h1><p class="page-lead">CSR is an independent platform that documents and connects the people, companies and activities shaping Cambodia’s startup and innovation landscape.</p></div></section>
   <section class="section" aria-labelledby="mission-title"><div class="container about-story-grid"><div><p class="csr-eyebrow">Our purpose</p><h2 id="mission-title">A clearer picture helps the whole ecosystem move forward.</h2></div><div class="about-story-copy"><p>Cambodia Startup Review exists to increase the visibility of Cambodian startups and help stakeholders understand the country’s startup ecosystem.</p><p>We share founder stories, startup developments and ecosystem perspectives so local and international audiences can discover the people building companies and the organizations supporting them.</p><p>CSR is not an association, government body or investment fund. It is a neutral platform focused on documenting Cambodia’s startup community and making information about it easier to access.</p></div></div></section>
@@ -22,4 +39,4 @@
   <section class="home-about-band about-bottom-band"><div class="container home-about-inner"><p class="csr-eyebrow">Stay connected to the ecosystem</p><h2>Follow the stories and events shaping Cambodia’s startup community.</h2><div class="hero-actions"><a class="button button-light" href="blogs.html">Read the blogs <span class="btn-arrow">›</span></a><a class="button button-outline-light" href="events.html">See upcoming events</a></div></div></section>
 </main>
 <footer class="footer"><div class="container footer-grid"><div><strong>Cambodia Startup Review</strong><p>Stories and information from Cambodia’s startup ecosystem.</p></div><div><strong>Explore</strong><p><a href="index.html">Home</a> · <a href="events.html">Events</a> · <a href="blogs.html">Blogs</a></p></div><div><strong>Our position</strong><p>An independent platform. Not an association, government body or investment fund.</p></div></div></footer>
-<script src="app.js"></script></body></html>
+<script src="stakeholder-categories.js"></script><script src="app.js"></script></body></html>

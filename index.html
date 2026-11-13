@@ -6,13 +6,79 @@
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
 </head><body>
-<header class="site-header"><div class="container nav-wrap">
-  <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a>
-  <button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
-  <nav class="nav" id="nav" aria-label="Primary navigation"><a href="index.html" aria-current="page">Home</a><a href="about.html">About Us</a><a href="events.html">Events</a><a href="blogs.html">Blogs</a></nav>
-</div></header>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a>
+    <button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
+  </div>
+</header>
+<button class="menu-backdrop" id="menuBackdrop" type="button" aria-label="Close navigation" hidden></button>
+<nav class="nav" id="nav" aria-label="Primary navigation" aria-hidden="true" inert>
+  <div class="drawer-head"><span class="drawer-kicker">Explore CSR</span><button class="drawer-close" id="closeMenu" type="button" aria-label="Close navigation">×</button></div>
+  <a class="drawer-link" data-nav-page href="index.html">Home</a>
+  <a class="drawer-link" data-nav-page href="about.html">About Us</a>
+  <a class="drawer-link" data-nav-page href="events.html">Events</a>
+  <a class="drawer-link" data-nav-page href="blogs.html">Blogs</a>
+  <div class="drawer-accordion">
+    <button class="drawer-section-toggle" id="stakeholderToggle" type="button" aria-controls="stakeholderNavLinks" aria-expanded="false"><span>Stakeholders</span><span class="drawer-chevron" aria-hidden="true">⌄</span></button>
+    <div class="stakeholder-subnav" id="stakeholderNavLinks" hidden></div>
+  </div>
+</nav>
 <main id="main-content" class="home-main">
   <div class="home-vanta-backdrop" id="homeVanta" aria-hidden="true"></div>
+  <section class="event-ticker" aria-label="Upcoming startup events">
+    <p class="sr-only" id="eventTickerAccessible"></p>
+    <div class="event-ticker-track" id="eventTickerTrack" aria-hidden="true"></div>
+  </section>
+
+  <section class="section home-calendar-section" aria-labelledby="home-calendar-title">
+    <div class="container">
+      <div class="section-heading split home-calendar-heading">
+        <div><p class="csr-eyebrow">The event calendar</p><h2 id="home-calendar-title">Make room for what’s next.</h2><p class="home-calendar-lead">See the week or month at a glance, spot the busy days and find your next connection.</p></div>
+        <a class="text-link" href="events.html">All events <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="home-calendar-controls">
+        <div class="calendar-view-toggle" role="group" aria-label="Calendar view">
+          <button type="button" data-calendar-view="week" aria-pressed="true">Week</button>
+          <button type="button" data-calendar-view="month" aria-pressed="false">Month</button>
+        </div>
+        <div class="calendar-period-controls">
+          <button type="button" id="calendarPrev" aria-label="Previous week">←</button>
+          <strong id="calendarPeriodLabel" aria-live="polite"></strong>
+          <button type="button" id="calendarNext" aria-label="Next week">→</button>
+        </div>
+      </div>
+      <div class="home-calendar-layout">
+        <div class="home-calendar-board">
+          <div class="calendar-weekdays" role="row">
+            <span role="columnheader">Mon</span><span role="columnheader">Tue</span><span role="columnheader">Wed</span><span role="columnheader">Thu</span><span role="columnheader">Fri</span><span role="columnheader">Sat</span><span role="columnheader">Sun</span>
+          </div>
+          <div class="home-calendar-grid" id="homeCalendarGrid" role="grid" aria-label="Startup event calendar"></div>
+          <div class="calendar-legend"><span class="calendar-legend-dot" aria-hidden="true"></span> Day with an event <span class="calendar-legend-busy" aria-hidden="true">3+</span> Busier day</div>
+        </div>
+        <aside class="calendar-insights" aria-label="Event calendar highlights">
+          <section class="calendar-next-event" aria-labelledby="calendarNextLabel">
+            <p class="calendar-insight-label" id="calendarNextLabel">Up next</p>
+            <p class="calendar-countdown" id="calendarCountdownValue"></p>
+            <h3 id="calendarNextTitle"></h3>
+            <p id="calendarNextMeta" class="calendar-next-meta"></p>
+            <a class="text-link" href="events.html">Event details <span aria-hidden="true">→</span></a>
+          </section>
+          <section class="calendar-busy-summary" aria-live="polite">
+            <p class="calendar-insight-label" id="calendarBusyLabel">Busiest day this week</p>
+            <strong id="calendarBusyDate"></strong>
+            <p id="calendarBusyCount"></p>
+          </section>
+          <section class="calendar-selected-day" aria-live="polite">
+            <p class="calendar-insight-label" id="calendarSelectedLabel">Selected day</p>
+            <h3 id="calendarSelectedDate"></h3>
+            <ul id="calendarSelectedEvents"></ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </section>
+
   <section class="hero event-hero" aria-labelledby="home-title">
     <div class="container hero-head"><p class="csr-eyebrow">Event spotlight · Cambodia</p><h1 id="home-title">Find your next connection in Cambodia’s startup <em>community.</em></h1><p class="hero-lead">Browse upcoming events for founders, innovators and ecosystem partners.</p></div>
     <div class="container event-spotlight" id="eventSpotlight" role="region" aria-roledescription="carousel" aria-label="Spotlight events">
@@ -52,4 +118,4 @@
   <section class="home-about-band"><div class="container home-about-inner"><p class="csr-eyebrow">About Cambodia Startup Review</p><h2>Independent, focused on Cambodia, built around the ecosystem.</h2><p>CSR is not an association, government body or investment fund. It is a platform for making the people and progress of Cambodia’s startup community more visible.</p><a class="button button-light" href="about.html">About CSR <span class="btn-arrow">›</span></a></div></section>
 </main>
 <footer class="footer"><div class="container footer-grid"><div><strong>Cambodia Startup Review</strong><p>Stories and information from Cambodia’s startup ecosystem.</p></div><div><strong>Explore</strong><p><a href="about.html">About Us</a> · <a href="events.html">Events</a> · <a href="blogs.html">Blogs</a></p></div><div><strong>Our position</strong><p>An independent platform. Not an association, government body or investment fund.</p></div></div></footer>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js" defer></script><script src="app.js" defer></script></body></html>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js" defer></script><script src="stakeholder-categories.js" defer></script><script src="app.js" defer></script></body></html>
