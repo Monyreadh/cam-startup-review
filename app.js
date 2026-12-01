@@ -272,6 +272,16 @@
     { start: '2026-11-17', date: '17 Nov 2026', title: 'CNAI Accelerator 4 Closing Ceremony', venue: 'Novotel Phnom Penh BKK1' },
     { start: '2026-11-18', date: '18 Nov 2026', title: 'CJAP Cohort 9 Demo Day', venue: 'CJCC Hall, Cambodia-Japan Cooperation Center' },
     { start: '2026-11-20', date: '20 Nov 2026', title: 'GSG: Unlocking Impact Capital in Cambodia', venue: 'Khmer Enterprise (KE)' },
+    { start: '2026-11-15', date: '15 Nov 2026', title: 'Cambodia Entrepreneurship Day (CED) 2026', venue: 'AUPP' },
+    { start: '2026-11-16', date: '16 Nov 2026', title: 'Impact Talk', venue: 'Impact Hub Phnom Penh' },
+    { start: '2026-11-20', date: '20 Nov 2026', title: 'Cybersecurity Summit 2026', venue: 'Sokha Phnom Penh Hotel' },
+    { start: '2026-11-30', date: '30 Nov 2026', title: 'Impact Talk', venue: 'Impact Hub Phnom Penh' },
+    { start: '2026-12-03', date: '3 Dec 2026', title: 'Reverse Innovation Demo Day', venue: 'Oakwood Premier Phnom Penh' },
+    { start: '2026-12-03', date: '3 Dec 2026', title: 'EuroCham Digital Economy Forum', venue: 'Novotel Phnom Penh BKK1' },
+    { start: '2026-12-05', date: '5 Dec 2026', title: 'Khmer Coders Gathering v2', venue: 'Auditorium, Rose Apple Square Siem Reap' },
+    { start: '2026-12-06', date: '6 Dec 2026', title: 'Closing Ceremony BANDOS DYNAMIC Startup Competition 2026', venue: 'National Incubation Center of Cambodia (NICC)' },
+    { start: '2026-12-12', end: '2026-12-13', date: '12–13 Dec 2026', title: 'Makers Festival', venue: 'Koh Norea Night Market' },
+    { start: '2026-12-12', end: '2026-12-13', date: '12–13 Dec 2026', title: 'CamDX Hackathon: AI & Vibe Coding', venue: 'Sokha Phnom Penh Hotel' },
     { start: '2025-03-29', date: '29 Mar 2025', title: '15th Annual Business Model Competition Cambodia', venue: 'Raintree', summary: 'Twelve university teams pitched business and social venture ideas; WESYNC won gold.', sourceUrl: 'https://kiripost.com/stories/university-teams-compete-in-15th-annual-business-model-competition-bmc-cambodia', sourceLabel: 'Read coverage on Kiripost' },
     { start: '2025-11-25', date: '2025 edition', title: 'CAMESCO25: From Collaboration to Catalyzing Systemic Impact', venue: 'Shangri-La Phnom Penh', summary: 'Coverage published 25 Nov 2025 reports that over 260 participants from 190 organizations gathered to discuss collaboration across Cambodia’s entrepreneurial ecosystem.', sourceUrl: 'https://cambodiainvestmentreview.com/2025/11/25/camesco25-from-collaboration-to-catalyzing-systemic-impact-in-cambodias-entrepreneurial-ecosystem/', sourceLabel: 'Read coverage at Cambodia Investment Review', archive: true }
   ];
