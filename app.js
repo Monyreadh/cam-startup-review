@@ -149,7 +149,6 @@
     { start: '2026-01-19', date: '19 Jan 2026', title: 'JICA Quest Demo Day', venue: 'Tokyo Innovation Base' },
     { start: '2026-01-23', date: '23 Jan 2026', title: 'Executive AI Recruitment Summit 2026 by Workingna', venue: 'Techo Startup Center (TSC)' },
     { start: '2026-01-23', date: '23 Jan 2026', title: 'Innovation Technology Competition Season 3', venue: 'CamTech University' },
-    { start: '2026-01-28', date: '28 Jan 2026', title: 'Founders Connect ft Neak Sokkim of Chalatex', venue: 'KY iCenter' },
     { start: '2026-01-28', date: '28 Jan 2026', title: 'GCIP Cohort 3 Award Ceremony', venue: 'Shangri-La Hotel Phnom Penh' },
     { start: '2026-01-29', date: '29 Jan 2026', title: 'Launch Event of Digital Insights', venue: 'Innovation Center, CADT' },
     { start: '2026-01-29', date: '29 Jan 2026', title: 'JCI Founders Connect with CEO of Brown Coffee', venue: 'Khmer Enterprise (KE)' },
@@ -200,7 +199,7 @@
     { start: '2026-11-19', date: '19 Nov 2026', title: 'CAMESCO 2026', venue: 'Shangri-La Hotel Phnom Penh' },
     { start: '2026-01-18', date: '18 Jan 2026', title: 'Startup Expo', venue: 'Phum Impact, Battambang' },
     { start: '2026-01-18', date: '18 Jan 2026', title: 'Elevate', venue: 'Impact Hub Phnom Penh' },
-    { start: '2026-01-28', date: '28 Jan 2026', title: 'Founder Connect: Agriculture & Food Innovation in Cambodia', venue: 'KY iCenter' },
+    { start: '2026-01-28', date: '28 Jan 2026', title: 'Founder Connect: Agriculture & Food Innovation in Cambodia', venue: 'KY iCenter', summary: 'Speakers included Neak Sokkim, founder and CEO of Chalatex.' },
     { start: '2026-01-31', date: '31 Jan 2026', title: 'Startup Expo', venue: 'Phum Impact, Battambang' },
     { start: '2026-02-01', date: '1 Feb 2026', title: 'Elevate', venue: 'Impact Hub Phnom Penh' },
     { start: '2026-02-12', date: '12 Feb 2026', title: 'Entrepreneur Investment Support Information Session', venue: 'Online' },
@@ -273,6 +272,7 @@
     { start: '2026-11-18', date: '18 Nov 2026', title: 'CJAP Cohort 9 Demo Day', venue: 'CJCC Hall, Cambodia-Japan Cooperation Center' },
     { start: '2026-11-20', date: '20 Nov 2026', title: 'GSG: Unlocking Impact Capital in Cambodia', venue: 'Khmer Enterprise (KE)' },
     { start: '2026-11-15', date: '15 Nov 2026', title: 'Cambodia Entrepreneurship Day (CED) 2026', venue: 'AUPP' },
+    { start: '2026-11-15', date: '15 Nov 2026', title: 'NASA Space Apps Challenge Phnom Penh 2026', venue: 'AUPP Technology Center' },
     { start: '2026-11-16', date: '16 Nov 2026', title: 'Impact Talk', venue: 'Impact Hub Phnom Penh' },
     { start: '2026-11-20', date: '20 Nov 2026', title: 'Cybersecurity Summit 2026', venue: 'Sokha Phnom Penh Hotel' },
     { start: '2026-11-30', date: '30 Nov 2026', title: 'Impact Talk', venue: 'Impact Hub Phnom Penh' },
@@ -280,46 +280,188 @@
     { start: '2026-12-03', date: '3 Dec 2026', title: 'EuroCham Digital Economy Forum', venue: 'Novotel Phnom Penh BKK1' },
     { start: '2026-12-05', date: '5 Dec 2026', title: 'Khmer Coders Gathering v2', venue: 'Auditorium, Rose Apple Square Siem Reap' },
     { start: '2026-12-06', date: '6 Dec 2026', title: 'Closing Ceremony BANDOS DYNAMIC Startup Competition 2026', venue: 'National Incubation Center of Cambodia (NICC)' },
+    { start: '2026-12-10', date: '10 Dec 2026', title: 'AI in Motion Demo Day', venue: 'Fairfield by Marriott Phnom Penh' },
     { start: '2026-12-12', end: '2026-12-13', date: '12–13 Dec 2026', title: 'Makers Festival', venue: 'Koh Norea Night Market' },
     { start: '2026-12-12', end: '2026-12-13', date: '12–13 Dec 2026', title: 'CamDX Hackathon: AI & Vibe Coding', venue: 'Sokha Phnom Penh Hotel' },
     { start: '2025-03-29', date: '29 Mar 2025', title: '15th Annual Business Model Competition Cambodia', venue: 'Raintree', summary: 'Twelve university teams pitched business and social venture ideas; WESYNC won gold.', sourceUrl: 'https://kiripost.com/stories/university-teams-compete-in-15th-annual-business-model-competition-bmc-cambodia', sourceLabel: 'Read coverage on Kiripost' },
     { start: '2025-11-25', date: '2025 edition', title: 'CAMESCO25: From Collaboration to Catalyzing Systemic Impact', venue: 'Shangri-La Phnom Penh', summary: 'Coverage published 25 Nov 2025 reports that over 260 participants from 190 organizations gathered to discuss collaboration across Cambodia’s entrepreneurial ecosystem.', sourceUrl: 'https://cambodiainvestmentreview.com/2025/11/25/camesco25-from-collaboration-to-catalyzing-systemic-impact-in-cambodias-entrepreneurial-ecosystem/', sourceLabel: 'Read coverage at Cambodia Investment Review', archive: true }
   ];
 
-  const stockPhotos = {
-    conference: {
-      url: 'https://images.unsplash.com/photo-1769798643237-8642a3fbe5bc?auto=format&fit=crop&w=720&q=78',
-      alt: 'conference audience listening to a speaker'
+  const eventPhotos = {
+    "2026-01-28|Founder Connect: Agriculture & Food Innovation in Cambodia": {
+      "url": "images/events/2026-founder-connect.jpg",
+      "alt": "Speakers at the agriculture and food innovation discussion",
+      "credit": "Cambodia Investment Review",
+      "source": "https://cambodiainvestmentreview.com/2026/02/09/startup-grind-cambodia-highlights-agriculture-and-food-innovation-at-founder-connect-event/"
     },
-    networking: {
-      url: 'https://images.unsplash.com/photo-1775163560631-6ff15eb2fa1f?auto=format&fit=crop&w=720&q=78',
-      alt: 'people networking at a technology event'
+    "2026-02-07|Cambodia STEM Festival 2026": {
+      "url": "images/events/2026-stem-festival.jpg",
+      "alt": "Attendees gathered at the Cambodia STEM Festival",
+      "credit": "Kiripost",
+      "source": "https://kiripost.com/stories/cambodia-stem-festival-fruitful-day-innovation"
     },
-    founders: {
-      url: 'https://images.unsplash.com/photo-1779896411967-c35d5dade32f?auto=format&fit=crop&w=720&q=78',
-      alt: 'two people collaborating on a laptop'
+    "2026-02-24|DGIA Scaling Green X Digital Solutions": {
+      "url": "images/events/2026-green-digital.jpg",
+      "alt": "Participants visiting the green technology exhibits",
+      "credit": "Vann Chanthada / Kiripost",
+      "source": "https://www.kiripost.com/stories/six-green-digital-startups-showcase-impact-at-dgix-finale"
     },
-    technology: {
-      url: 'https://images.unsplash.com/photo-1774901128281-a884cd447af5?auto=format&fit=crop&w=720&q=78',
-      alt: 'code on a computer screen'
+    "2026-02-25|33rd Give A Day Event": {
+      "url": "images/events/2026-give-a-day-33.jpg",
+      "alt": "Participants at the 33rd Give a Day",
+      "credit": "Cambodia Investment Review",
+      "source": "https://cambodiainvestmentreview.com/2026/03/04/give-a-day-33-connecting-entrepreneurial-support-organizations-and-financial-actors-through-practical-exchange/"
     },
-    sustainability: {
-      url: 'https://images.unsplash.com/photo-1545209575-704d1434f9cd?auto=format&fit=crop&w=720&q=78',
-      alt: 'solar panels in a renewable energy field'
+    "2026-03-05|Cambodia Entrepreneur Showcase": {
+      "url": "images/events/2026-entrepreneur-showcase.jpg",
+      "alt": "Founders and partners at the Cambodia Entrepreneur Showcase",
+      "credit": "2080 Ventures",
+      "source": "https://www.2080.ventures/insights/2080-co-hosts-the-cambodia-entrepreneur-showcase"
     },
-    delivery: {
-      url: 'https://images.unsplash.com/photo-1792587043431-801ba07d0c6d?auto=format&fit=crop&w=720&q=78',
-      alt: 'delivery worker on a scooter in an Asian city'
+    "2026-03-26|4th National STI Day": {
+      "url": "images/events/2026-sti-day.jpg",
+      "alt": "Visitors exploring the Daikin exhibit at National STI Day",
+      "credit": "Daikin Cambodia",
+      "source": "https://daikin-airconditioning.com.kh/information/daikin-cambodia-showcases-latest-innovations-at-the-4th-national-sti-day"
+    },
+    "2026-03-29|ACTSmart Showcase": {
+      "url": "images/events/2026-actsmart.jpg",
+      "alt": "Startup teams on stage at the ACTSmart Showcase",
+      "credit": "Cambodia Investment Review",
+      "source": "https://cambodiainvestmentreview.com/2026/04/03/actsmart-unveils-six-high-potential-startups-as-cambodias-next-generation-of-founders-takes-shape/"
+    },
+    "2026-06-25|Technopreneur Bootcamp 2.0 Launch Ceremony": {
+      "url": "images/events/2026-techpreneur.jpg",
+      "alt": "Speakers launching Techpreneur Bootcamp 2.0",
+      "credit": "B2B Asia News",
+      "source": "https://b2b-asianews.com/news/techpreneur-bootcamp-20-officially-launches-in-cambodia-welcoming-60-future-tech-talent-in-full-stack-development-and-ai-data-science/"
+    },
+    "2026-07-01|34th Give A Day Event": {
+      "url": "images/events/2026-give-a-day-34.jpg",
+      "alt": "Group portrait at the 34th Give a Day",
+      "credit": "Swisscontact",
+      "source": "https://www.swisscontact.org/en/news/give-a-day-34-aligning-funding-diversification-with-organisational-purpose-and-strategy"
+    },
+    "2026-07-30|National Business Financing Forum 2026": {
+      "url": "images/events/2026-financing-forum.jpg",
+      "alt": "Speaker addressing the National Business Financing Forum",
+      "credit": "Cambodianess",
+      "source": "https://cambodianess.com/article/national-business-financing-forum-highlights-government-support-for-msmes"
+    },
+    "2026-07-31|Cambodia Tech Sprint Day": {
+      "url": "images/events/2026-tech-sprint.jpg",
+      "alt": "Participants at Cambodia Tech Sprint Day",
+      "credit": "The Khmer Daily Network",
+      "source": "https://www.thekhmerdailynetwork.com/news/cambodia-tech-sprint-day-successfully-kicks-off-national-powered-by-cambodia-campaign-467"
+    },
+    "2026-08-11|Launch Ceremony of the National Strategy on Startup Development 2026–2030": {
+      "url": "images/events/2026-startup-strategy.jpg",
+      "alt": "Officials launching the national startup strategy",
+      "credit": "Kiripost",
+      "source": "https://kiripost.com/stories/cambodia-workshop-national-strategy-startup-development-2026-2030"
+    },
+    "2026-08-15|Mekong Tech Festival": {
+      "url": "images/events/2026-mekong-tech.jpg",
+      "alt": "Robotics demonstration at the 2026 Mekong Tech Festival",
+      "credit": "Kiripost",
+      "source": "https://kiripost.com/stories/mekong-tech-festival-promotes-innovation-and-collaboration-among-cambodian-youth"
+    },
+    "2026-09-11|3rd Digital Trade Forum and Online Expo": {
+      "url": "images/events/2026-digital-trade.jpg",
+      "alt": "Delegates at the third Cambodia Digital Trade Forum",
+      "credit": "Ministry of Foreign Affairs, Malaysia",
+      "source": "https://www.kln.gov.my/web/khm_phnom-penh/post/opening-ceremony-of-the-3rd-cambodia-digital-trade-forum-and-online-expo"
+    },
+    "2026-09-15|Cambodia Clean Energy Week & Summit": {
+      "url": "images/events/2026-clean-energy.jpg",
+      "alt": "Clean Energy Week panel on careers",
+      "credit": "Heang Tong / Cambodianess",
+      "source": "https://cambodianess.com/article/cambodias-clean-energy-shift-creates-jobs-but-skills-gap-remains"
+    },
+    "2026-09-30|Cambodia Circular Economy Forum": {
+      "url": "images/events/2026-circular-economy.jpg",
+      "alt": "Panel on circular agriculture at the Cambodia Circular Economy Forum",
+      "credit": "Lach Socheata / Kiripost",
+      "source": "https://www.kiripost.com/stories/circular-agriculture-needs-market-demand-to-scale-minister-says"
+    },
+    "2026-10-21|CODE-C 2026": {
+      "url": "images/events/2026-code-c.jpg",
+      "alt": "Virtual reality demonstration at CODE-C",
+      "credit": "SIMPLE Project",
+      "source": "https://project-simple.eu/simple-project-at-code-c-2026-bringing-vr-to-cambodias-largest-developer-conference/"
+    },
+    "2026-10-22|EuroCham Cambodia Health Innovation Forum 2026": {
+      "url": "images/events/2026-health-innovation.jpg",
+      "alt": "Health Innovation Forum panel on insurance coverage",
+      "credit": "EuroCham Cambodia",
+      "source": "https://eurocham-cambodia.org/eurocham-health-innovation-forum-2026-champions-stronger-healthcare-coordination-in-cambodia/"
+    },
+    "2026-10-31|Saharka Cyber Safety Summit": {
+      "url": "images/events/2026-saharka.png",
+      "alt": "Students and guests at the Saharka Cyber Safety Summit",
+      "credit": "Kiripost",
+      "source": "https://kiripost.com/stories/aupp-liger-grade-10-students-lead-saharka-cyber-safety-summit-2026-bringing-schools-and-cambodias-digital-community-together/%5C"
+    },
+    "2026-11-15|Cambodia Entrepreneurship Day (CED) 2026": {
+      "url": "images/events/2026-entrepreneurship-day.jpg",
+      "alt": "Cambodia Entrepreneurship Day participants at AUPP",
+      "credit": "AUPP",
+      "source": "https://www.aupp.edu.kh/fostering-future-innovators-cambodia-entrepreneurship-day-ced-2026-at-aupp/"
+    },
+    "2026-11-15|FrancoTech Innovation Competition": {
+      "url": "images/events/2026-francotech.jpg",
+      "alt": "AlProtein on stage at the FrancoTech Innovation Competition",
+      "credit": "Egyptian Ministry of Communications and Information Technology",
+      "source": "https://mcit.gov.eg/en/Media_Center/Press_Room/Photo_Gallery/51860"
+    },
+    "2026-11-15|Black Swan Summit": {
+      "url": "images/events/2026-black-swan.jpg",
+      "alt": "Delegates at the Black Swan Summit in Phnom Penh",
+      "credit": "Agence Kampuchea Presse",
+      "source": "https://akp.gov.kh/index.php/post/detail/386826"
+    },
+    "2026-11-16|ASEAN Startup Connect": {
+      "url": "images/events/2026-asean-connect.jpg",
+      "alt": "Summit delegates and speakers on stage",
+      "credit": "ASEAN Startup Connect",
+      "source": "https://aseanstartupconnect.org/en/summit"
+    },
+    "2026-11-19|CAMESCO 2026": {
+      "url": "images/events/2026-camesco.png",
+      "alt": "Attendees at CAMESCO 2026",
+      "credit": "Fresh News",
+      "source": "https://plus.freshnews.com.kh/freshnewsplus/448551-2026-11-20-18-11-48-563"
+    },
+    "2026-11-20|Cybersecurity Summit 2026": {
+      "url": "images/events/2026-cybersecurity.jpg",
+      "alt": "Audience at the Cybersecurity Summit in Phnom Penh",
+      "credit": "AMS",
+      "source": "https://ams.com.kh/news/society/national/1339672"
+    },
+    "2026-12-03|Reverse Innovation Demo Day": {
+      "url": "images/events/2026-reverse-innovation.jpg",
+      "alt": "Award presentation at Reverse Innovation Demo Day",
+      "credit": "Techo Startup Center via Riel Media",
+      "source": "https://riel-media.com/en/economy/cambodian-startups-reverse-innovation-2026/"
+    },
+    "2026-12-03|EuroCham Digital Economy Forum": {
+      "url": "images/events/2026-digital-economy.jpg",
+      "alt": "Digital Economy Forum panel on scaling smart agriculture",
+      "credit": "EuroCham Cambodia",
+      "source": "https://eurocham-cambodia.org/eurocham-digital-economy-forum-examines-the-next-frontier-of-cambodias-digital-transformation/"
+    },
+    "2026-12-10|AI in Motion Demo Day": {
+      "url": "images/events/2026-ai-in-motion.jpg",
+      "alt": "Three winning founders at AI in Motion Demo Day",
+      "credit": "Keng Sotherng / Kiripost",
+      "source": "https://kiripost.com/stories/three-homegrown-ai-startups-win-top-spots-in-digital-solutions-contest"
+    },
+    "2026-12-12|CamDX Hackathon: AI & Vibe Coding": {
+      "url": "images/events/2026-camdx.jpg",
+      "alt": "Team Neko celebrating first place at the CamDX Hackathon",
+      "credit": "Kiripost",
+      "source": "https://kiripost.com/stories/innovating-for-the-public-good-inside-the-inaugural-camdx-hackathon-2026"
     }
-  };
-  const photoForEvent = event => {
-    const context = `${event.title} ${event.venue} ${event.summary || ''}`.toLowerCase();
-    if (/clean energy|green|eco|waste|circular|sustainab/.test(context)) return stockPhotos.sustainability;
-    if (/delivery|e-commerce|logistics/.test(context)) return stockPhotos.delivery;
-    if (/artificial intelligence|\bai\b|digital|technology|\btech\b|data|coding|blockchain|developer/.test(context)) return stockPhotos.technology;
-    if (/founder|startup|entrepreneur|business model|pitch|demo|showcase|connect|network|meetup/.test(context)) return stockPhotos.founders;
-    if (/summit|forum|conference|festival|competition|ceremony|workshop|expo|exhibition/.test(context)) return stockPhotos.conference;
-    return stockPhotos.networking;
   };
 
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({
@@ -505,16 +647,39 @@
     const statusClass = status === 'upcoming' ? 'event-date-upcoming' : status === 'unspecified' ? 'event-date-unspecified' : 'event-date-past';
     const details = event.summary ? `<p class="event-description">${escapeHtml(event.summary)}</p>` : '';
     const source = event.sourceUrl ? `<a class="event-source-link" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(event.sourceLabel)} <span aria-hidden="true">↗</span></a>` : '';
-    const photo = photoForEvent(event);
+    const eventKey = event.start + '|' + event.title;
+    const photo = eventPhotos[eventKey];
+    const gallery = photo?.source;
+    const thumbnail = photo ? `<button type="button" class="event-thumbnail" aria-haspopup="dialog" aria-label="View full photo for ${escapeHtml(event.title)}"><img src="${escapeHtml(photo.url)}" alt="${escapeHtml(photo.alt)}" loading="lazy" decoding="async"><span aria-hidden="true">&#x2922;</span></button>` : '';
+    const galleryLabel = photo ? `Photo: ${photo.credit}` : 'View event coverage';
     const searchText = `${event.title} ${event.venue} ${event.date} ${event.summary || ''}`.toLowerCase();
     return `<article class="event-card event-listing" data-event-card data-month="${monthKey}" data-status="${status}" data-search="${escapeHtml(searchText)}">
-      <div class="event-thumbnail"><img src="${photo.url}" alt="Stock photo: ${escapeHtml(photo.alt)}" loading="lazy"><span>Stock photo</span></div>
       <div class="event-date ${statusClass}"><span>${escapeHtml(event.date)}</span></div>
-      <div class="event-card-body"><p class="event-kicker">${statusLabel}${event.archive ? ' · 2025 coverage' : ''}</p><h3>${escapeHtml(event.title)}</h3><p class="event-location">${escapeHtml(event.venue)}</p>${details}${source}</div>
+      <div class="event-card-body"><p class="event-kicker">${statusLabel}${event.archive ? ' · 2025 coverage' : ''}</p><h3>${escapeHtml(event.title)}</h3><p class="event-location">${escapeHtml(event.venue)}</p>${details}${source}${gallery ? `<a class="event-source-link" href="${escapeHtml(gallery)}" target="_blank" rel="noopener noreferrer">${escapeHtml(galleryLabel)} <span aria-hidden="true">↗</span></a>` : ''}</div>
+      ${thumbnail}
     </article>`;
   }).join('');
 
   const searchInput = document.getElementById('eventSearch');
+  const viewer = document.getElementById('eventViewer');
+  eventGrid.addEventListener('click', e => {
+    const button = e.target.closest('.event-thumbnail');
+    if (!button || !viewer) return;
+    const preview = button.querySelector('img');
+    const full = viewer.querySelector('img');
+    full.src = preview.src;
+    full.alt = preview.alt;
+    viewer.querySelector('p').textContent = button.closest('article').querySelector('h3').textContent;
+    viewer.showModal();
+  });
+  viewer?.addEventListener('click', e => {
+    if (e.target === viewer) viewer.close();
+  });
+  eventGrid.querySelectorAll('.event-thumbnail img').forEach(img => {
+    const removeThumbnail = () => img.closest('.event-thumbnail')?.remove();
+    img.addEventListener('error', removeThumbnail, { once: true });
+    if (img.complete && !img.naturalWidth) removeThumbnail();
+  });
   const monthFilter = document.getElementById('eventMonth');
   const resultCount = document.getElementById('eventResultCount');
   const emptyState = document.getElementById('eventEmpty');

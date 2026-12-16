@@ -5,16 +5,18 @@
   <title>Events | Cambodia Startup Review</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 </head><body>
 <header class="site-header">
   <div class="container nav-wrap">
-    <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><span class="brand-mark">CSR</span><span class="brand-text">Cambodia Startup Review</span></a>
+    <a class="brand" href="index.html" aria-label="Cambodia Startup Review home"><img class="brand-logo" src="images/csr-logo.png" width="480" height="223" alt="Cambodia Startup Review"></a>
+    <nav class="home-primary-links" aria-label="Main pages"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="events.html" aria-current="page">Events</a><a href="blogs.html">Blogs</a></nav>
     <button class="mobile-menu" id="mobileMenu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Open navigation">☰</button>
   </div>
 </header>
 <button class="menu-backdrop" id="menuBackdrop" type="button" aria-label="Close navigation" hidden></button>
 <nav class="nav" id="nav" aria-label="Primary navigation" aria-hidden="true" inert>
-  <div class="drawer-head"><span class="drawer-kicker">Explore CSR</span><button class="drawer-close" id="closeMenu" type="button" aria-label="Close navigation">×</button></div>
+  <div class="drawer-head"><span class="drawer-kicker"><img class="drawer-logo" src="images/csr-mark.png" width="192" height="67" alt="">Explore CSR</span><button class="drawer-close" id="closeMenu" type="button" aria-label="Close navigation">×</button></div>
   <a class="drawer-link" data-nav-page href="index.html">Home</a>
   <a class="drawer-link" data-nav-page href="about.html">About Us</a>
   <a class="drawer-link" data-nav-page href="events.html">Events</a>
@@ -35,10 +37,15 @@
     <div class="event-filter-actions" id="eventFilters" role="group" aria-label="Filter by event status"><button class="event-filter-button active" type="button" data-event-filter="all" aria-pressed="true">All events</button><button class="event-filter-button" type="button" data-event-filter="upcoming" aria-pressed="false">Upcoming</button><button class="event-filter-button" type="button" data-event-filter="past" aria-pressed="false">Past</button></div>
     <p class="event-result-count" id="eventResultCount" role="status" aria-live="polite"></p>
     <div class="all-events-grid" id="eventGrid"></div>
+    <dialog class="event-viewer" id="eventViewer" aria-label="Event photo">
+      <form method="dialog"><button aria-label="Close photo" autofocus>&times;</button></form>
+      <img alt="">
+      <p></p>
+    </dialog>
     <p class="event-empty" id="eventEmpty" hidden>No events match these filters. Try another search or month.</p>
     <noscript><p class="event-empty">Enable JavaScript to browse and filter the event calendar.</p></noscript>
-    <p class="source-note">Includes all listings from the supplied 2026 Cambodia Startup Event List, plus event details from the supplied announcements and 2025 coverage. Calendar entries without a date are marked accordingly. Event thumbnails are illustrative stock photos, not photos of the specific listed events. Photos by <a href="https://unsplash.com/photos/diverse-audience-attentively-listening-at-a-conference-event-CvG2lnWbm8s" target="_blank" rel="noopener noreferrer">Carlos Gil</a>, <a href="https://unsplash.com/photos/people-mingling-at-an-indoor-event-with-warm-lighting-OsuDfn4vtLA" target="_blank" rel="noopener noreferrer">Olena Kholina</a>, <a href="https://unsplash.com/photos/two-people-collaborating-on-a-laptop-in-a-bright-room-BiN7U2lF53A" target="_blank" rel="noopener noreferrer">Sandisk</a>, <a href="https://unsplash.com/photos/computer-screen-displaying-code-and-project-files-A9jp72Owzvs" target="_blank" rel="noopener noreferrer">Bernd Dittrich</a>, <a href="https://unsplash.com/photos/solar-panels-during-daytime-mG8sgwkMhCY" target="_blank" rel="noopener noreferrer">Mariana Proença</a> and <a href="https://unsplash.com/photos/delivery-person-on-scooter-at-restaurant-VqMRB-9Jti0" target="_blank" rel="noopener noreferrer">Kris Tian</a> via the <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash License</a>.</p>
+    <p class="source-note">Includes all listings from the supplied 2026 Cambodia Startup Event List, plus event details from the supplied announcements and 2025 coverage. Calendar entries without a date are marked accordingly.</p>
   </div></section>
 </main>
-<footer class="footer"><div class="container footer-grid"><div><strong>Cambodia Startup Review</strong><p>Stories and information from Cambodia’s startup ecosystem.</p></div><div><strong>Explore</strong><p><a href="index.html">Home</a> · <a href="about.html">About Us</a> · <a href="blogs.html">Blogs</a></p></div><div><strong>Our position</strong><p>An independent platform. Not an association, government body or investment fund.</p></div></div></footer>
+<footer class="footer"><div class="container footer-grid"><div><a class="footer-brand" href="index.html"><img class="brand-logo" src="images/csr-logo.png" width="480" height="223" alt="Cambodia Startup Review"></a><p>Stories and information from Cambodia’s startup ecosystem.</p></div><div><strong>Explore</strong><p><a href="index.html">Home</a> · <a href="about.html">About Us</a> · <a href="blogs.html">Blogs</a></p></div><div><strong>Our position</strong><p>An independent platform. Not an association, government body or investment fund.</p></div></div></footer>
 <script src="stakeholder-categories.js"></script><script src="app.js"></script></body></html>
